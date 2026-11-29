@@ -45,7 +45,15 @@ describe('data API grants (supabase-forms)', () => {
 
   it('never grants anything to anon: the anon key is public', () => {
     expect(grants.filter((grant) => grant.roles.includes('anon'))).toEqual([])
-    expect(allSql).not.toMatch(/\banon\b/i)
+    const anonStatements = allSql
+      .split(';')
+      .map((sql) => sql.trim())
+      .filter((sql) => /\banon\b/i.test(sql))
+
+    expect(anonStatements).toEqual([
+      'revoke all on public.forms from anon, authenticated, service_role',
+      'revoke all on public.form_submissions from anon, authenticated, service_role',
+    ])
   })
 
   it('grants form_submissions to service_role only', () => {

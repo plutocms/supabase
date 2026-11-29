@@ -6,7 +6,8 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 // The copy test of 001_forms.sql. It runs every base migration of @plutocms/supabase, then the
 // migration of this layer, in PGlite (Postgres in memory). It never connects to a real database.
 // The Supabase parts that the migrations need (the roles, the auth and storage schemas,
-// auth.uid) are stubs.
+// auth.uid) are stubs. The default privileges copy a Supabase project, which grants every new table
+// in public to anon and authenticated: the migration must revoke them.
 const baseDir = join(__dirname, '..', '..', 'supabase', 'db', 'migrations')
 const layerDir = join(__dirname, '..', 'db', 'migrations')
 const baseFiles = readdirSync(baseDir)
@@ -31,6 +32,7 @@ create function auth.uid() returns uuid language sql stable as $$ select nullif(
 create function auth.role() returns text language sql stable as $$ select coalesce(nullif(current_setting('request.jwt.claim.role', true), ''), 'anon') $$;
 create function auth.jwt() returns jsonb language sql stable as $$ select '{}'::jsonb $$;
 grant usage on schema public, auth to anon, authenticated, service_role;
+alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
 `
 
 const user = (n: number) => `00000000-0000-0000-0000-00000000000${n}`

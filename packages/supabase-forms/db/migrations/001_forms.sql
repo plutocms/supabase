@@ -70,7 +70,10 @@ create policy "Allow authenticated delete"
   to authenticated
   using (public.has_capability('forms:write'));
 
--- No anon grant. service_role gets the four commands (the forms layer reads a form with it).
+-- No anon grant. service_role gets the four commands (the forms layer reads a form with it). The
+-- revoke first removes the default grants of a Supabase project (all privileges, truncate too,
+-- which row level security does not cover), then the grants give exactly the four commands.
+revoke all on public.forms from anon, authenticated, service_role;
 grant select, insert, update, delete on public.forms to authenticated;
 grant select, insert, update, delete on public.forms to service_role;
 
@@ -94,5 +97,8 @@ create index if not exists idx_form_submissions_form_created_at
 
 alter table public.form_submissions enable row level security;
 
--- No policy, and no grant but service_role. Neither anon nor authenticated can read the table.
+-- No policy, and no grant but service_role. Neither anon nor authenticated can read the table. The
+-- revoke first removes the default grants of a Supabase project (all privileges, truncate too,
+-- which row level security does not cover), then the grants give exactly the four commands.
+revoke all on public.form_submissions from anon, authenticated, service_role;
 grant select, insert, update, delete on public.form_submissions to service_role;
