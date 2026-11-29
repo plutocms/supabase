@@ -17,6 +17,12 @@
       "package-name": "@plutocms/supabase-blog",
       "component": "supabase-blog",
       "include-component-in-tag": true
+    },
+    "packages/supabase-forms": {
+      "package-name": "@plutocms/supabase-forms",
+      "component": "supabase-forms",
+      "include-component-in-tag": true,
+      "initial-version": "0.1.0"
     }
   }
 }
