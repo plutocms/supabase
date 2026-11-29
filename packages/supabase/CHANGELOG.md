@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.34.1](https://github.com/plutocms/supabase/compare/v0.34.0...v0.34.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **supabase:** refuse anonymous callers on the admin read routes ([#345](https://github.com/plutocms/supabase/issues/345)) ([c0ec851](https://github.com/plutocms/supabase/commit/c0ec8519c4af52f305cb00bc72bb9daf77e3931e))
+
 ## [0.34.0](https://github.com/plutocms/supabase/compare/v0.33.0...v0.34.0) (2026-11-16)
 
 
