@@ -1,7 +1,7 @@
 {
   "name": "@plutocms/supabase-forms",
   "type": "module",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Forms on Supabase for Pluto: the forms and the submissions in your database",
   "author": "Victor Ribeiro",
   "license": "MIT",
