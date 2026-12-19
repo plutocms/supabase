@@ -66,7 +66,7 @@
     },
     "packages/supabase-forms": {
       "name": "@plutocms/supabase-forms",
-      "version": "0.0.0",
+      "version": "0.1.0",
       "dependencies": {
         "@nuxtjs/supabase": "^2.1.0",
         "@plutocms/forms": ">=0.2.0 <1.0.0",
