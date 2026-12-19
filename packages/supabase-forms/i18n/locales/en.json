@@ -1,0 +1,7 @@
+{
+  "supabase-forms": {
+    "errors": {
+      "noServiceKey": "The form submissions need the Supabase secret key. Set SUPABASE_SECRET_KEY on the server."
+    }
+  }
+}

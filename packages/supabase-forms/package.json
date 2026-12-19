@@ -1,0 +1,50 @@
+{
+  "name": "@plutocms/supabase-forms",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Forms on Supabase for Pluto: the forms and the submissions in your database",
+  "author": "Victor Ribeiro",
+  "license": "MIT",
+  "homepage": "https://github.com/plutocms/supabase/tree/main/packages/supabase-forms#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/plutocms/supabase.git",
+    "directory": "packages/supabase-forms"
+  },
+  "bugs": {
+    "url": "https://github.com/plutocms/supabase/issues"
+  },
+  "main": "./nuxt.config.ts",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "dev:prepare": "nuxt prepare",
+    "prettier": "prettier --write .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "nuxi typecheck",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@nuxtjs/supabase": "^2.1.0",
+    "@plutocms/forms": ">=0.2.0 <1.0.0",
+    "@plutocms/supabase": ">=0.34.1 <1.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.15",
+    "@nuxt/ui": "^4.12.0",
+    "@plutocms/core": ">=0.76.0 <1.0.0",
+    "@types/node": "^26.6.5",
+    "@vueuse/nuxt": "^14.4.0",
+    "nuxt": "^4.6.2",
+    "vitest": "^5.0.5",
+    "vue": "3.5.44",
+    "vue-router": "5.4.0",
+    "vue-tsc": "^3.3.13"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

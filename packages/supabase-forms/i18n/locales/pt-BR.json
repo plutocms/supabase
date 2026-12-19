@@ -1,0 +1,7 @@
+{
+  "supabase-forms": {
+    "errors": {
+      "noServiceKey": "Os envios dos formulários precisam da chave secreta do Supabase. Defina SUPABASE_SECRET_KEY no servidor."
+    }
+  }
+}

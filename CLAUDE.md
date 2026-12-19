@@ -2,13 +2,14 @@
 
 The monorepo of the Supabase integration of Pluto. It is a Bun workspace.
 
-| Package                  | npm name                  | Tags                   |
-| ------------------------ | ------------------------- | ---------------------- |
-| `packages/supabase`      | `@plutocms/supabase`      | `vX.Y.Z`               |
-| `packages/supabase-shop` | `@plutocms/supabase-shop` | `supabase-shop-vX.Y.Z` |
-| `packages/supabase-blog` | `@plutocms/supabase-blog` | `supabase-blog-vX.Y.Z` |
+| Package                   | npm name                   | Tags                    |
+| ------------------------- | -------------------------- | ----------------------- |
+| `packages/supabase`       | `@plutocms/supabase`       | `vX.Y.Z`                |
+| `packages/supabase-shop`  | `@plutocms/supabase-shop`  | `supabase-shop-vX.Y.Z`  |
+| `packages/supabase-blog`  | `@plutocms/supabase-blog`  | `supabase-blog-vX.Y.Z`  |
+| `packages/supabase-forms` | `@plutocms/supabase-forms` | `supabase-forms-vX.Y.Z` |
 
-`supabase-shop` and `supabase-blog` run on the tables of `supabase`. A change that touches both
+`supabase-shop`, `supabase-blog` and `supabase-forms` run on the tables of `supabase`. A change that touches more than one
 is one PR.
 
 ## Rules
@@ -52,5 +53,5 @@ rule when a layer extends another Pluto layer.
 - `bun run typecheck`, `bun run test`, `bun run build` (each runs supabase, then shop, then blog)
 - One package: `bun run --cwd packages/<name> <script>`
 
-CI and release use the files in `.github/`. Releases come from release-please (three packages,
+CI and release use the files in `.github/`. Releases come from release-please (four packages,
 separate PRs). The skills of each package are in `packages/<name>/.claude/skills`.
