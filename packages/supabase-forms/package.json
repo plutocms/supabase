@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "@nuxtjs/supabase": "^2.1.0",
-    "@plutocms/forms": ">=0.1.1 <1.0.0",
+    "@plutocms/forms": ">=0.2.0 <1.0.0",
     "@plutocms/supabase": ">=0.34.1 <1.0.0"
   },
   "devDependencies": {
