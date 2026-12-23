@@ -28,21 +28,21 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@nuxtjs/supabase": "^2.1.0",
+    "@nuxtjs/supabase": "^2.2.0",
     "@plutocms/forms": ">=0.2.0 <1.0.0",
     "@plutocms/supabase": ">=0.34.1 <1.0.0"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.15",
-    "@nuxt/ui": "^4.12.0",
+    "@electric-sql/pglite": "^0.6.3",
+    "@nuxt/ui": "^4.13.3",
     "@plutocms/core": ">=0.76.0 <1.0.0",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@vueuse/nuxt": "^14.4.0",
-    "nuxt": "^4.6.2",
-    "vitest": "^5.0.5",
+    "nuxt": "^4.7.1",
+    "vitest": "^5.1.2",
     "vue": "3.5.44",
     "vue-router": "5.4.0",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.4.4"
   },
   "publishConfig": {
     "access": "public"
